@@ -1,4 +1,37 @@
-# AI Factory Florida — Big Idea
+# AI Factory Florida
+
+AI Factory Florida is a **digital software factory**. The aim is to find recurring problems, build software that solves them and reuse proven components across products. Florida is the initial market. A future facility is an option if customers or operating costs justify one.
+
+**First 90 days** — Get a first paying customer and see whether that customer uses the product again. A paid order for a different job is a stronger test of repeat demand.
+
+## Start here
+
+| Resource | What it covers |
+| --- | --- |
+| [90-day plan](plan.md) | Who does what, where to stop and which parts to automate |
+| [Research and assumptions](outputs/2026-12-29/) | Repository review, buyer screening method, cost assumptions and sources |
+| [Decision brief · PDF](outputs/2026-12-29/AI-Factory-Florida-Decision-Brief.pdf) | Ten pages on the operating model, alternatives, funding and product economics |
+| [Two sample reviews · PDF](outputs/2026-12-29/Florida-Bid-Review-Samples.pdf) | A revised solicitation and a comparable bid with no addendum listed |
+| [Interactive bid research · HTML](outputs/2026-12-29/Florida-Bid-Research.html) | Search published bidder names, inspect original records, export CSV and model costs |
+
+For the interactive report, use **Download raw file** on GitHub and open the saved HTML in a browser. Filters, calculations and export run locally. Source links open external records.
+
+## First experiment under consideration
+
+Would a Florida civil contractor pay **$149** for a human-reviewed checklist before submitting a public bid, then buy it again? The research found recurring bidding activity. No customer purchase, product choice or price has been validated. Confirm that a qualified reviewer is available before offering live work.
+
+Start with two historical examples. One changed the scope and deadline. The other had an earlier cutoff for obtaining documents. Ask an estimator which check would have saved time, what their team already does and who would approve a paid trial.
+
+## What should carry over to the next product?
+
+Capture the source, compare revisions, validate claims, route uncertainty to a reviewer and record whether the customer used and paid for the result. Retain tested procedures and software components. Keep customer records and access separate. Measure the engineering hours saved on a second workflow before investing in a shared platform.
+
+The [eight workstream outlines](workstreams/) and [expanded studio concept](outputs/expanded_plan.md) document earlier ideas. The [current plan](plan.md) gives the proposed sequence and distinguishes confirmed goals from experiments.
+
+<details>
+<summary>Original studio concept and research notes · historical</summary>
+
+The following is the original proposal at [5148702](https://github.com/maxlife11/ai-factory-flora/tree/514870287300ea6c4b4bb57669b8019ce7c6b0e2). It preserves ideas for later review. Treat the founder descriptions, certifications, partner relationships, funding, physical sites and launch targets as unverified planning assumptions.
 
 **Mission:** Build a Florida‑based startup *factory* / incubator that co‑founds multiple AI ventures per year, staffed by shared engineering & marketing teams, operating from an infrastructure hub in **Palm Coast** (DC BLOX data center) and **St. Petersburg Greenhouse**, serving **government/defense** and **veteran** communities.
 
@@ -56,3 +89,5 @@
 
 *Workspace:* `/var/minis/workspace/ai-factory-flora/`
 *Plan doc:* [WORKSPACE.md](minis://workspace/ai-factory-flora/plan.md) (link below once written).
+
+</details>
