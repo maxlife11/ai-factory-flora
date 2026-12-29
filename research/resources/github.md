@@ -1,10 +1,27 @@
-# GitHub Capture Guide
+# GitHub Capture Guide (Details)
 
-Placeholder — TBD from subagent research.
+## Actual Repo
+- **GitHub URL**: https://github.com/maxlife11/ai-factory-flora  
+- **Clone URL**: `https://github.com/maxlife11/ai-factory-flora.git`  
+- **Local path**: `/var/minis/workspace/ai-factory-flora`
 
-## Steps
-1. Create GitHub repo via CLI or API.
-2. Initialize git locally in /var/minis/workspace/ai-factory-flora.
-3. Add remote origin (user-specific URL).
-4. Commit and push all files.
-5. Set up GitHub Pages or Wiki for documentation.
+## Push workflow (already done)
+1. Repo created via GitHub API (`POST https://api.github.com/user/repos`).
+2. Local git repo initialized.
+3. All files committed and pushed to `origin` (`https://github.com/maxlife11/ai-factory-flora.git`).
+
+## To add new content
+```bash
+cd /var/minis/workspace/ai-factory-flora
+git add -A
+git commit -m "Add/Update <file>"
+git push origin main
+```
+
+## Helper scripts in /var/minis (for future use)
+- `create_repo.py` – create a GitHub repo via API (set `GITHUB_TOKEN`).
+- `add_readme.py` – push an AI‑agent‑friendly README to a configured repo.
+- `api_add_file.py` – add one or more files via the GitHub Content API.
+- `add_to_repo.py` – full‑featured file adder (checks existing files).
+
+See the earlier workflow output for exact usage examples.
